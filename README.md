@@ -72,6 +72,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0079-word-search/) | Medium |
+| [0199-binary-tree-right-side-view](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0337-house-robber-iii](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0337-house-robber-iii/) | Medium |
@@ -80,6 +81,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0802-find-eventual-safe-states/) | Medium |
@@ -231,10 +233,12 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0337-house-robber-iii](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0337-house-robber-iii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0337-house-robber-iii](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0337-house-robber-iii/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
