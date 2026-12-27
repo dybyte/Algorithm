@@ -25,6 +25,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0641-design-circular-deque](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
 | [0851-loud-and-rich](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0851-loud-and-rich/) | Medium |
 | [0877-stone-game](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
+| [0994-rotting-oranges](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +83,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0200-number-of-islands](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0207-course-schedule/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0802-find-eventual-safe-states/) | Medium |
+| [0994-rotting-oranges](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +95,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0063-unique-paths-ii](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0063-unique-paths-ii/) | Medium |
 | [0079-word-search](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
+| [0994-rotting-oranges](https://github.com/dybyte/Algorithm/tree/main/LeetCode/Medium/0994-rotting-oranges/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
